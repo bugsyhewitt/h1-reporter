@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "h1-reporter"
+version = "0.1.0"
+description = "HackerOne-markdown report generator for the necromancer suite"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Bugsy Hewitt" }]
+keywords = ["security", "bug-bounty", "hackerone", "reporting", "offensive-security"]
+
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/bugsyhewitt/h1-reporter"
+
+[tool.setuptools.packages.find]
+include = ["h1_reporter*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

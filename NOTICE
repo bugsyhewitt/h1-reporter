@@ -1,0 +1,23 @@
+h1-reporter
+Copyright (c) 2026 Bugsy Hewitt
+Licensed under the MIT License (see LICENSE).
+
+=============================================================================
+ABOUT
+=============================================================================
+
+h1-reporter is a shared library for the necromancer suite of offensive-security
+tools. It provides a single canonical `Finding` model and a deterministic
+HackerOne-markdown renderer so that report output is consistent across the
+suite's bug-bounty-output scanners (ferryman, tombstone, ouija, omen, ...).
+
+The library has no third-party runtime dependencies. All code is originally
+authored by the necromancer suite project.
+
+=============================================================================
+SCOPE
+=============================================================================
+
+h1-reporter formats findings. It does not perform scanning, network I/O, or
+any action against a target. The consuming scanner is responsible for mapping
+its own internal findings into the `Finding` shape this library defines.
